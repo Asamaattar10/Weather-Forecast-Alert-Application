@@ -1,0 +1,10 @@
+===== WEATHER REPORT =====
+
+City: Kolhapur
+Temperature: 32 °C
+Humidity: 41 %
+Weather: Smoke
+Wind Speed: 14 km/h
+
+ALERTS:
+No Weather Alerts
